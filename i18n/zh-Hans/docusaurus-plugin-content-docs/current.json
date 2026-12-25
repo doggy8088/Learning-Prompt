@@ -8,19 +8,19 @@
     "description": "The label for category 📁 Big List in sidebar midjourney"
   },
   "sidebar.midjourney.category.📁 Big List.link.generated-index.description": {
-    "message": "这里汇总了各种 text prompt 需要用到的风格词。",
+    "message": "這裡彙總了各種 text prompt 需要用到的風格詞。",
     "description": "The generated-index page description for category 📁 Big List in sidebar midjourney"
   },
   "sidebar.chatGPT.category.😎 Fundamentals": {
-    "message": "😎 基础篇",
+    "message": "😎 基礎篇",
     "description": "The label for category 😎 Fundamentals in sidebar chatGPT"
   },
   "sidebar.chatGPT.category.😎 Fundamentals.link.generated-index.description": {
-    "message": "如果你对 AI 和 Prompt Engineering 不是很了解，建议你从基础篇开始读起。如果你已经了解基本的用法，那可以直接跳去高级篇阅读。",
+    "message": "如果你對 AI 和 Prompt Engineering 不是很瞭解，建議你從基礎篇開始讀起。如果你已經瞭解基本的用法，那可以直接跳去進階篇閱讀。",
     "description": "The generated-index page description for category 😎 Fundamentals in sidebar chatGPT"
   },
   "sidebar.chatGPT.category.Basic Scenarios": {
-    "message": "基本使用场景 & 使用技巧",
+    "message": "基本使用場景 & 使用技巧",
     "description": "The label for category Basic Scenarios in sidebar chatGPT"
   },
   "sidebar.chatGPT.category.Basic Scenarios.link.generated-index.title": {
@@ -28,20 +28,20 @@
     "description": "The generated-index page title for category Basic Scenarios in sidebar chatGPT"
   },
   "sidebar.chatGPT.category.Basic Scenarios.link.generated-index.description": {
-    "message": "AI 的使用场景非常多，基础篇仅介绍最最最常用的两种。后续会介绍更多使用场景和方法。",
+    "message": "AI 的使用場景非常多，基礎篇僅介紹最最最常用的兩種。後續會介紹更多使用場景和方法。",
     "description": "The generated-index page description for category Basic Scenarios in sidebar chatGPT"
   },
   "sidebar.chatGPT.category.🚀 Advanced": {
-    "message": "🚀 高级篇",
+    "message": "🚀 進階篇",
     "description": "The label for category 🚀 Advanced in sidebar chatGPT"
   },
   "sidebar.chatGPT.category.🚀 Advanced.link.generated-index.description": {
-    "message": "高级篇内容相对比较难，如果你对 AI 及 PE 还不是很了解建议先完成基础篇的阅读。",
+    "message": "進階篇內容相對比較難，如果你對 AI 及 PE 還不是很瞭解建議先完成基礎篇的閱讀。",
     "description": "The generated-index page description for category 🚀 Advanced in sidebar chatGPT"
   },
-  "sidebar.ai101.category.🏗️ AI 最佳实践": {
-    "message": "🏗️ AI 最佳实践",
-    "description": "The label for category 🏗️ AI 最佳实践 in sidebar ai101"
+  "sidebar.ai101.category.🏗️ AI 最佳做法": {
+    "message": "🏗️ AI 最佳做法",
+    "description": "The label for category 🏗️ AI 最佳做法 in sidebar ai101"
   },
   "sidebar.ai101.category.💊 Health": {
     "message": "💊 健康",
@@ -56,11 +56,11 @@
     "description": "The generated-index page description for category 💊 Health in sidebar ai101"
   },
   "sidebar.ai101.category.📖 Learning": {
-    "message": "📖 学习",
+    "message": "📖 學習",
     "description": "The label for category 📖 Learning in sidebar ai101"
   },
   "sidebar.ai101.category.📖 Learning.link.generated-index.title": {
-    "message": "📖 学习",
+    "message": "📖 學習",
     "description": "The generated-index page title for category 📖 Learning in sidebar ai101"
   },
   "sidebar.ai101.category.📖 Learning.link.generated-index.description": {
@@ -72,23 +72,23 @@
     "description": "The label for category 🗒️ Tips in sidebar chatGPT"
   },
   "sidebar.chatGPT.category.🗒️ Tips.link.generated-index.description": {
-    "message": "这里汇总了所有 prompt 技巧，方便各位查阅。如果你已经看过基础篇和高级篇内容，就仅需要从技巧 9 开始看即可。",
+    "message": "這裡彙總了所有 prompt 技巧，方便各位查閱。如果你已經看過基礎篇和進階篇內容，就僅需要從技巧 9 開始看即可。",
     "description": "The generated-index page description for category 🗒️ Tips in sidebar chatGPT"
   },
   "sidebar.welcome.category.💡 Insights and Sharing": {
-    "message": "💡 感悟与分享",
+    "message": "💡 感悟與分享",
     "description": "The label for category 💡 Insights and Sharing in sidebar welcome"
   },
   "sidebar.welcome.category.💡 Insights and Sharing.link.generated-index.description": {
-    "message": "主要分享我个人的感悟和实践。",
+    "message": "主要分享我個人的感悟和實踐。",
     "description": "The generated-index page description for category 💡 Insights and Sharing in sidebar welcome"
   },
   "sidebar.welcome.category.Paper Sharing": {
-    "message": "论文分享",
+    "message": "論文分享",
     "description": "The label for category Paper Sharing in sidebar welcome"
   },
   "sidebar.welcome.category.Paper Sharing.link.generated-index.description": {
-    "message": "每天看 30 分钟论文。",
+    "message": "每天看 30 分鐘論文。",
     "description": "The generated-index page description for category Paper Sharing in sidebar welcome"
   },
   "sidebar.welcome.category.My Insight": {
@@ -100,27 +100,27 @@
     "description": "The generated-index page description for category My Insight in sidebar welcome"
   },
   "sidebar.welcome.category.📚 Recommendations": {
-    "message": "📚 推荐",
+    "message": "📚 推薦",
     "description": "The label for category 📚 Recommendations in sidebar welcome"
   },
   "sidebar.welcome.category.📚 Recommendations.link.generated-index.description": {
-    "message": "汇集各种我个人认为不错的资料和产品。",
+    "message": "彙集各種我個人認為不錯的資料和產品。",
     "description": "The generated-index page description for category 📚 Recommendations in sidebar welcome"
   },
-  "sidebar.ai101.category.📖 语言模型介绍": {
-    "message": "📖 语言模型介绍",
-    "description": "The label for category 📖 语言模型介绍 in sidebar ai101"
+  "sidebar.ai101.category.📖 語言模型介紹": {
+    "message": "📖 語言模型介紹",
+    "description": "The label for category 📖 語言模型介紹 in sidebar ai101"
   },
   "sidebar.midjourney.category.😎 Fundamentals": {
-    "message": "😎 基础篇",
+    "message": "😎 基礎篇",
     "description": "The label for category 😎 Fundamentals in sidebar midjourney"
   },
   "sidebar.midjourney.category.😎 Fundamentals.link.generated-index.title": {
-    "message": "😎 基础篇",
+    "message": "😎 基礎篇",
     "description": "The generated-index page title for category 😎 Fundamentals in sidebar midjourney"
   },
   "sidebar.midjourney.category.😎 Fundamentals.link.generated-index.description": {
-    "message": "如果你对 AI 和 Prompt Engineering 不是很了解，建议你从基础篇开始读起。如果你已经了解基本的用法，那可以直接跳去高级篇阅读。",
+    "message": "如果你對 AI 和 Prompt Engineering 不是很瞭解，建議你從基礎篇開始讀起。如果你已經瞭解基本的用法，那可以直接跳去進階篇閱讀。",
     "description": "The generated-index page description for category 😎 Fundamentals in sidebar midjourney"
   },
   "sidebar.midjourney.category.🖊️ Text Prompt": {
@@ -128,7 +128,7 @@
     "description": "The label for category 🖊️ Text Prompt in sidebar midjourney"
   },
   "sidebar.midjourney.category.🖊️ Text Prompt.link.generated-index.description": {
-    "message": "通过一个个场景案例介绍 Midjourney text prompt 的撰写技巧。",
+    "message": "通過一個個場景案例介紹 Midjourney text prompt 的撰寫技巧。",
     "description": "The generated-index page description for category 🖊️ Text Prompt in sidebar midjourney"
   },
   "sidebar.midjourney.category.🗒️ Tips": {
@@ -136,19 +136,19 @@
     "description": "The label for category 🗒️ Tips in sidebar midjourney"
   },
   "sidebar.midjourney.category.🗒️ Tips.link.generated-index.description": {
-    "message": "这里汇总了所有 Midjourney text prompt 技巧，方便各位查阅。",
+    "message": "這裡彙總了所有 Midjourney text prompt 技巧，方便各位查閱。",
     "description": "The generated-index page description for category 🗒️ Tips in sidebar midjourney"
   },
   "sidebar.midjourney.category.🚀 Advanced": {
-    "message": "🚀 高级篇",
+    "message": "🚀 進階篇",
     "description": "The label for category 🚀 Advanced in sidebar midjourney"
   },
   "sidebar.midjourney.category.🚀 Advanced.link.generated-index.title": {
-    "message": "🚀 高级篇",
+    "message": "🚀 進階篇",
     "description": "The generated-index page title for category 🚀 Advanced in sidebar midjourney"
   },
   "sidebar.midjourney.category.🚀 Advanced.link.generated-index.description": {
-    "message": "高级篇内容相对不需要关注，如果你对 Midjourney 已经很了解，可以看看。",
+    "message": "進階篇內容相對不需要關注，如果你對 Midjourney 已經很瞭解，可以看看。",
     "description": "The generated-index page description for category 🚀 Advanced in sidebar midjourney"
   }
 }
